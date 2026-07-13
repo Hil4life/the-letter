@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Letter</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/animations.css">
+
+    <link rel="stylesheet" href="css/variables.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<button 
+     id="musicToggle"
+     class="music-btn"
+     aria-label="Toggle background music">
+
+    🎵
+
+</button>
+<body>
+
+    <!-- LOADING SCREEN -->
+<div id="loader" class="loader">
+
+    <div class="loader-content">
+
+        <h2>✨ Preparing Something Special...</h2>
+
+        <p id="loadingText">
+            Gathering memories...
+        </p>
+
+        <div class="progress-bar">
+            <div class="progress"></div>
+        </div>
+
+    </div>
+
+</div>
+
+   <div class="stars">
+    <span class="small"></span>
+    <span class="medium"></span>
+    <span class="large"></span>
+    <span class="small"></span>
+    <span class="medium"></span>
+    <span class="large"></span>
+    <span class="small"></span>
+    <span class="medium"></span>
+    <span class="large"></span>
+    <span class="small"></span>
+</div>
+
+
+<div class="shooting-stars">
+
+    <span></span>
+    <span></span>
+    <span></span>
+
+</div>
+
+    <div class="moon"></div>
+
+    <div class="aurora aurora-one"></div>
+
+    <div class="aurora aurora-two"></div>
+
+    <!--HERO SECTION -->
+    <main class="hero">
+
+        <div class="glass-card">
+
+            <p class="eyebrow">
+                A message built for someone special.
+            </p>
+
+            <h1>
+                Some websites are built with code.
+            </h1>
+
+            <h2>
+                This is one built with gratitude and love from the deepest debt of my heart if that's a language lol!!! 🤣
+            </h2>
+
+            <p class="description">
+                Before you continue...... there is something i would love to ask you.
+            </p>
+
+            <a href="#" class="btn primary">
+                Begin
+            </a>
+
+
+        </div>
+    </main>
+
+    <!-- ACCEPT SECTION -->
+     <section class="accept-screen">
+
+        <div class="glass-card">
+
+            <h2>
+                Will you accept it?
+            </h2>
+
+            <button id="acceptBtn" class="btn primary">
+                    <i class="fas fa-heart"></i>
+                    Yes,I'll accept
+             </button>
+             <button class="btn secondary">
+                <i class="far fa-clock"></i>    Maybe later
+             </button>   
+
+            </div>
+
+        </div>
+
+     </section>
+
+     <!--ENVELOPE -->
+     <section class="envelope-screen">
+
+ <div  
+     class="envelope"
+      id="envelope"
+     tabindex="0"
+     role="button"
+     aria-label="Open the letter"
+     >
+            <div class="envelope-back"></div>
+        <div class="letter">
+            <h2>Open Me</h2>
+        </div>
+        <div class="envelope-front"></div>
+        <div class="envelope-flap"></div>
+    </div>
+    </section>
+
+
+     <!--FULL LETTER -->
+     <section class="full-letter" id="fullLetter">
+        <article class="letter-paper">
+            <h1>Dear Someone Special</h1>
+            
+              <p id="letterText"></p> 
+        </article>
+
+      <div class="final-message-container">
+
+    <button id="finalBtn" class="btn primary">
+        ✨ One Last Thing...
+    </button>
+
+</div>
+     </section>
+
+     <section id="finalMessage" class="final-message">
+
+    <h2>
+        This website exists because you believed I could build it.
+    </h2>
+
+    <p>
+
+        Every animation.<br>
+
+        Every button.<br>
+
+        Every line of code.<br><br>
+
+        Exists because someone believed in me before I believed in myself.
+
+    </p>
+
+    <h3>
+
+        Thank you, Anthony ❤️
+
+    </h3>
+
+    <p>
+     
+        Built with gratitude by <span class="signature">Hilda ❤️</span>
+
+     </p>
+
+     <p class="closing-line">
+
+    Some people teach code.
+
+    You taught me confidence.
+
+    And am forever grateful.
+
+    </p>
+
+    <div class="fireworks">
+
+    <span></span>
+    <span></span>
+    <span></span>
+
+</div>
+
+<div id="fireworks"></div>
+
+    <!-- ADD IT HERE -->
+ <button 
+     id="restartBtn"
+     class="btn primary"
+     aria-label="Restart the experience"
+    >
+        ↺ Experience Again
+    </button>
+
+     <div class="ending-stars">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+</section>
+
+<audio id="bgMusic" loop>
+
+    <source src="assets/audio/gratitude.mp3" type="audio/mpeg">
+</audio>
+
+     <script src="js/script.js"></script>
+
+</p>
+</body>
+</html>
+

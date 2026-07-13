@@ -1,0 +1,27 @@
+:root {
+    /*===== COLORS =====*/
+    --background: #020617;
+
+    --background-light:#0f172a;
+
+    --card:rgba(255,255,255,.08);
+  
+    --border:rgba(255,255,255,.15);
+
+    --text:#dbeafe;
+
+    --white: #ffffff;
+
+    --accent:#7dd3fc;
+
+    --shadow:rgba(0,0,0,.45);
+
+    /*===== FONTS =====*/
+
+    --heading: 'Cormorant Garamond' , serif;
+
+    --body: 'Poppins', sans-serif;
+
+    --code:'JetBrains Mono', monospace;
+    
+}
