@@ -1,6 +1,9 @@
-# 💌 The Letter
+# ✉️ The Letter
+**Version: ** 1.0
 
-An interactive gratitude website built with **HTML, CSS, and JavaScript**.
+An interactive gratitude website built with HTML, CSS, and JavaScript.
+
+![The Letter Preview](assets/images/Preview.png)
 
 This project was created as a heartfelt thank-you to someone whose patience, encouragement, and belief inspired me to learn front-end development. Rather than writing a traditional letter, I wanted to create an experience that tells the story through animation, interaction, and design.
 
@@ -8,14 +11,14 @@ This project was created as a heartfelt thank-you to someone whose patience, enc
 
 ## 🌐 Live Demo
 
-**Live Website:**
-https://hil4life.github.io/the-letter/
+👉  https://hil4life.github.io/the-letter/
 
 ---
 
 ## 📂 Repository
 
-https://github.com/hil4life/the-letter
+GitHub Repository:
+ https://github.com/Hil4life/the-letter 
 
 ---
 
@@ -43,6 +46,28 @@ https://github.com/hil4life/the-letter
 - GitHub Pages
 
 ---
+
+## 📁 Project Structure
+
+```text
+The-Letter/
+│
+├── assets/
+│   ├── audio/
+│   └── images/
+│
+├── css/
+│   ├── animations.css
+│   ├── style.css
+│   └── variables.css
+│
+├── js/
+│   └── script.js
+│
+├── index.html
+└── README.md
+```
+--- 
 
 ## 📚 What I Learned
 
@@ -96,13 +121,32 @@ More than learning HTML, CSS, and JavaScript, this project represents gratitude,
 
 ---
 
+## 🌱 My Journey
+
+This is my first completed front-end project.
+
+It represents countless hours of learning, experimenting, debugging, and growing as a developer.
+
+I hope it is the first of many.
+
+---
 ## 👨‍💻 Author
 
-**Ebong**
+**Hilda(Ebong)**❤️
 
-GitHub:
+GitHub Profile:
 https://github.com/hil4life
 
 ---
 
-*"Some websites are built with code. This one was built with gratitude."*
+## ⭐ If you enjoyed this project
+
+If you enjoyed exploring this project, consider giving it a ⭐ on GitHub.
+
+Every star motivates me to keep learning and building.
+
+---
+
+> "Some websites are built with code.
+>
+> This one was built with gratitude."
